@@ -1,0 +1,63 @@
+{
+  "name": "ballast-radar",
+  "version": "0.1.0",
+  "description": "Terminal radar for cold email domain deliverability: MX, SPF, DKIM, DMARC, 9 DNSBL blacklists, RDAP domain age, live watch TUI and cold email linter.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Ballast <contact@ballast.to> (https://ballast.to)",
+  "homepage": "https://ballast.to/check",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/useballast/ballast-radar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/useballast/ballast-radar/issues"
+  },
+  "keywords": [
+    "cold-email",
+    "deliverability",
+    "dns",
+    "spf",
+    "dkim",
+    "dmarc",
+    "dnsbl",
+    "spamhaus",
+    "blacklist",
+    "tui",
+    "cli",
+    "email-linter",
+    "spintax",
+    "ballast"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "ballast-radar": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "esbuild src/cli.ts --bundle --platform=node --target=node20 --format=esm --banner:js='#!/usr/bin/env node' --outfile=dist/cli.js && esbuild src/index.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/index.js && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm run typecheck && pnpm run test && pnpm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
