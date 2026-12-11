@@ -140,7 +140,7 @@ export function renderDomainReport(r: DomainReport, opts: { watch?: boolean; pre
   lines.push(cta);
 
   const title = `${brand("●")} ${bold(white("ballast-radar"))}${opts.watch ? muted(" · live") : ""}`;
-  const meta = opts.watch ? muted(`updated ${new Date(r.checkedAt).toLocaleTimeString()}`) : muted("v0.1.0");
+  const meta = opts.watch ? muted(`updated ${new Date(r.checkedAt).toLocaleTimeString()}`) : muted("v0.1.1");
   return box(title, meta, lines, w);
 }
 

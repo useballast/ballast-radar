@@ -1,11 +1,11 @@
 {
   "name": "ballast-radar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Terminal radar for cold email domain deliverability: MX, SPF, DKIM, DMARC, 9 DNSBL blacklists, RDAP domain age, live watch TUI and cold email linter.",
   "license": "MIT",
   "type": "module",
   "author": "Ballast <contact@ballast.to> (https://ballast.to)",
-  "homepage": "https://ballast.to/check",
+  "homepage": "https://ballast.to",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/useballast/ballast-radar.git"

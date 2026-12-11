@@ -3,7 +3,7 @@ import { checkDomain, type CheckOptions, type DomainReport } from "./check-domai
 import { lintEmail, splitSubjectAndBody } from "./lint-email.js";
 import { renderDomainReport, renderFleetReport, renderLintReport, setColor, startSpinner } from "./ui.js";
 
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 
 const HELP = `
 ballast-radar v${VERSION} — Terminal radar for cold email domain deliverability & copy linting.

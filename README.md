@@ -11,7 +11,7 @@ Check **MX**, **SPF** (with recursive RFC 7208 10-lookup counting), **DKIM** (23
 Zero runtime dependencies. Starts in ~50ms via `npx`.
 
 ```text
-╭─ ● ballast-radar ────────────────────────────────────────────────────────── v0.1.0 ─╮
+╭─ ● ballast-radar ────────────────────────────────────────────────────────── v0.1.1 ─╮
 │ ballast.to  Grade A  █████████████░  92/100                                  1420ms │
 │ Ready to send.  ·  Zoho Mail  ·  local DNS                                          │
 │ ─────────────────────────────────────────────────────────────────────────────────── │
